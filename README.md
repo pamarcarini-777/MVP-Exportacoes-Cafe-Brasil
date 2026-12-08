@@ -128,4 +128,6 @@ https://github.com/pamarcarini-777/MVP-Exportacoes-Cafe-Brasil
 
 ### Notebook Google Colab
 
+Acesso direto ao notebook do MVP:
+
 https://colab.research.google.com/drive/1-dEH56AXLy7HDmbbtWT2ZuuZnqFKYjR-?usp=sharing
