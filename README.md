@@ -131,3 +131,10 @@ https://github.com/pamarcarini-777/MVP-Exportacoes-Cafe-Brasil
 Acesso direto ao notebook do MVP:
 
 https://colab.research.google.com/drive/1-dEH56AXLy7HDmbbtWT2ZuuZnqFKYjR-?usp=sharing
+
+---
+
+## Licença
+
+Este repositório foi desenvolvido exclusivamente para fins acadêmicos como parte da disciplina Análise de Dados e Boas Práticas.
+
