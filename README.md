@@ -51,7 +51,7 @@ O valor FOB por quilograma das exportações brasileiras de café em grão vario
 ## Principais Resultados
 
 - Foram identificadas evidências compatíveis com comportamento sazonal das exportações brasileiras de café em grão ao longo dos meses do ano.
-- O valor FOB por quilograma apresentou variação significativa entre 2016 e 2025, passando de aproximadamente US$ 2,66/kg para US$ 6,55/kg.
+- O valor FOB por quilograma apresentou variação variação expressiva ao longo do período analisado, com tendência de crescimento especialmente a partir de 2021.
 - A base analisada apresentou boa qualidade, sem valores ausentes e sem registros duplicados.
 - Foram implementadas decisões de pré-processamento relacionadas ao tratamento de registros com peso igual a zero, construção da variável FOB_KG e avaliação de transformação logarítmica.
 
